@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ferme de Baratou – Poulets Fermiers à Villeneuve-sur-Lot</title>
+  <meta name="description" content="La Ferme de Baratou vous propose chaque samedi matin des poulets rôtis fermiers, des légumes et des patates de saison. Vente directe producteur à Villeneuve-sur-Lot (47)." />
+  <link rel="stylesheet" href="style.css" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Playfair+Display:wght@400;600;700&family=Lato:wght@300;400;700&display=swap" rel="stylesheet" />
+</head>
+<body>
+
+  <!-- ========== HEADER / NAV ========== -->
+  <header class="header" id="top">
+    <nav class="nav container">
+      <a href="#top" class="nav__logo">
+        <span class="nav__logo-icon">🐓</span>
+        <span class="nav__logo-text">Ferme de Baratou</span>
+      </a>
+      <button class="nav__burger" id="burger" aria-label="Menu" aria-expanded="false">
+        <span></span><span></span><span></span>
+      </button>
+      <ul class="nav__links" id="navLinks">
+        <li><a href="#accueil">Accueil</a></li>
+        <li><a href="#notre-ferme">Notre Ferme</a></li>
+        <li><a href="#produits">Nos Produits</a></li>
+        <li><a href="#ou-nous-trouver">Nous Trouver</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- ========== HERO ========== -->
+  <section class="hero" id="accueil">
+    <div class="hero__overlay"></div>
+    <div class="hero__content container">
+      <p class="hero__badge">Vente directe du producteur</p>
+      <h1 class="hero__title">Ferme de Baratou</h1>
+      <p class="hero__subtitle">Poulets rôtis fermiers &amp; légumes de saison<br>directement du producteur à votre table</p>
+      <div class="hero__cta">
+        <a href="#produits" class="btn btn--primary">Découvrir nos produits</a>
+        <a href="#ou-nous-trouver" class="btn btn--outline">Nous trouver</a>
+      </div>
+      <div class="hero__badge-hours">
+        <span class="badge-dot"></span>
+        Ouvert chaque <strong>samedi de 9h à 13h</strong>
+      </div>
+    </div>
+    <div class="hero__scroll">
+      <a href="#notre-ferme" aria-label="Défiler vers le bas">
+        <div class="hero__scroll-arrow"></div>
+      </a>
+    </div>
+  </section>
+
+  <!-- ========== BANDEAU INFOS ========== -->
+  <section class="infobar">
+    <div class="container infobar__grid">
+      <div class="infobar__item">
+        <span class="infobar__icon">📍</span>
+        <div>
+          <strong>Parking Téréva</strong>
+          <p>121 Route de Fumel, Villeneuve-sur-Lot</p>
+        </div>
+      </div>
+      <div class="infobar__item">
+        <span class="infobar__icon">🕘</span>
+        <div>
+          <strong>Samedi uniquement</strong>
+          <p>9h00 – 13h00</p>
+        </div>
+      </div>
+      <div class="infobar__item">
+        <span class="infobar__icon">📞</span>
+        <div>
+          <strong>Téléphone</strong>
+          <p><a href="tel:+33634965126">06 34 96 51 26</a></p>
+        </div>
+      </div>
+      <div class="infobar__item">
+        <span class="infobar__icon">⭐</span>
+        <div>
+          <strong>Note clients</strong>
+          <p>5 / 5 – Excellent</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== NOTRE FERME ========== -->
+  <section class="section notre-ferme" id="notre-ferme">
+    <div class="container">
+      <div class="section__header">
+        <span class="section__tag">Notre histoire</span>
+        <h2 class="section__title">Une ferme, une passion</h2>
+        <p class="section__intro">
+          Au cœur du Lot-et-Garonne, la Ferme de Baratou perpétue une tradition
+          agricole ancrée dans le respect des animaux, des saisons et du terroir.
+          Chaque produit que nous vous proposons est le fruit d'un élevage
+          soigneux et d'un savoir-faire transmis avec fierté.
+        </p>
+      </div>
+
+      <div class="valeurs__grid">
+        <div class="valeur-card">
+          <div class="valeur-card__icon">🌿</div>
+          <h3>Élevage naturel</h3>
+          <p>Nos volailles grandissent en plein air, nourries sainement, dans le respect de leur bien-être et des cycles naturels.</p>
+        </div>
+        <div class="valeur-card">
+          <div class="valeur-card__icon">🤝</div>
+          <h3>Circuit court</h3>
+          <p>Nous vous vendons directement nos produits, sans intermédiaire. Vous connaissez l'origine de ce que vous mangez.</p>
+        </div>
+        <div class="valeur-card">
+          <div class="valeur-card__icon">🌱</div>
+          <h3>Saisons respectées</h3>
+          <p>Nos légumes et pommes de terre sont cultivés au rythme des saisons, pour une fraîcheur et une saveur inégalées.</p>
+        </div>
+        <div class="valeur-card">
+          <div class="valeur-card__icon">❤️</div>
+          <h3>Passion du métier</h3>
+          <p>Chaque samedi, nous sommes là pour vous accueillir avec le sourire et vous faire découvrir le meilleur de notre ferme.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== PRODUITS ========== -->
+  <section class="section produits section--alt" id="produits">
+    <div class="container">
+      <div class="section__header">
+        <span class="section__tag">Nos produits</span>
+        <h2 class="section__title">Du producteur à votre assiette</h2>
+        <p class="section__intro">
+          Chaque samedi matin, retrouvez nos produits frais et savoureux sur
+          le parking de Téréva à Villeneuve-sur-Lot.
+        </p>
+      </div>
+
+      <div class="produits__grid">
+
+        <div class="produit-card produit-card--featured">
+          <div class="produit-card__img produit-card__img--poulet">
+            <div class="produit-card__badge">Produit phare</div>
+            <div class="produit-card__emoji">🍗</div>
+          </div>
+          <div class="produit-card__body">
+            <h3 class="produit-card__title">Poulet Rôti Fermier</h3>
+            <p class="produit-card__desc">
+              Notre spécialité ! Des poulets élevés en plein air sur notre ferme,
+              rôtis à la perfection chaque samedi matin. Dorés, juteux et parfumés,
+              ils font le bonheur de toute la famille.
+            </p>
+            <ul class="produit-card__atouts">
+              <li>Élevage plein air</li>
+              <li>Rôtissage sur place</li>
+              <li>Disponible dès 9h</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="produit-card">
+          <div class="produit-card__img produit-card__img--legumes">
+            <div class="produit-card__emoji">🥔</div>
+          </div>
+          <div class="produit-card__body">
+            <h3 class="produit-card__title">Pommes de Terre</h3>
+            <p class="produit-card__desc">
+              Cultivées sur notre exploitation, nos pommes de terre sont idéales
+              pour accompagner le poulet rôti ou cuisiner de délicieux plats.
+              Fraîches, savoureuses, directement de la terre.
+            </p>
+            <ul class="produit-card__atouts">
+              <li>Production locale</li>
+              <li>Variétés de saison</li>
+              <li>Vente en sac</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="produit-card">
+          <div class="produit-card__img produit-card__img--legumes2">
+            <div class="produit-card__emoji">🥦</div>
+          </div>
+          <div class="produit-card__body">
+            <h3 class="produit-card__title">Légumes de Saison</h3>
+            <p class="produit-card__desc">
+              En fonction de la saison, nous vous proposons une sélection de
+              légumes frais cultivés sur notre ferme. Tomates, courgettes,
+              haricots, salades… au fil des récoltes.
+            </p>
+            <ul class="produit-card__atouts">
+              <li>Fraîcheur garantie</li>
+              <li>Selon disponibilité</li>
+              <li>Rythme des saisons</li>
+            </ul>
+          </div>
+        </div>
+
+      </div>
+
+      <div class="produits__note">
+        <p>
+          ℹ️ Les produits disponibles peuvent varier selon la saison et les stocks.
+          N'hésitez pas à nous appeler avant de passer :
+          <a href="tel:+33634965126">06 34 96 51 26</a>
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== OU NOUS TROUVER ========== -->
+  <section class="section trouver" id="ou-nous-trouver">
+    <div class="container">
+      <div class="section__header">
+        <span class="section__tag">Rendez-vous</span>
+        <h2 class="section__title">Où nous trouver ?</h2>
+        <p class="section__intro">
+          Retrouvez-nous chaque <strong>samedi matin</strong> sur le parking de Téréva,
+          à Villeneuve-sur-Lot. Facile d'accès et avec parking PMR.
+        </p>
+      </div>
+
+      <div class="trouver__grid">
+        <div class="trouver__infos">
+          <div class="info-block">
+            <h3>📍 Adresse</h3>
+            <p>
+              Parking de Téréva<br>
+              121 Route de Fumel<br>
+              <strong>47300 Villeneuve-sur-Lot</strong>
+            </p>
+          </div>
+
+          <div class="info-block">
+            <h3>🕘 Horaires</h3>
+            <table class="horaires-table">
+              <tbody>
+                <tr><td>Lundi</td><td class="ferme">Fermé</td></tr>
+                <tr><td>Mardi</td><td class="ferme">Fermé</td></tr>
+                <tr><td>Mercredi</td><td class="ferme">Fermé</td></tr>
+                <tr><td>Jeudi</td><td class="ferme">Fermé</td></tr>
+                <tr><td>Vendredi</td><td class="ferme">Fermé</td></tr>
+                <tr class="ouvert"><td><strong>Samedi</strong></td><td class="ouvert-heure"><strong>9h00 – 13h00</strong></td></tr>
+                <tr><td>Dimanche</td><td class="ferme">Fermé</td></tr>
+              </tbody>
+            </table>
+          </div>
+
+          <div class="info-block">
+            <h3>♿ Accessibilité &amp; Services</h3>
+            <ul class="services-list">
+              <li>✅ Vente à emporter</li>
+              <li>✅ Parking PMR disponible</li>
+              <li>✅ Accès PMR</li>
+              <li>✅ Paiement en espèces</li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="trouver__map">
+          <div class="map-container">
+            <iframe
+              title="Localisation Ferme de Baratou – Parking Téréva, Villeneuve-sur-Lot"
+              src="https://www.openstreetmap.org/export/embed.html?bbox=0.6800%2C44.3900%2C0.7200%2C44.4100&layer=mapnik&marker=44.4000%2C0.7000"
+              style="border:0;"
+              allowfullscreen
+              loading="lazy">
+            </iframe>
+            <p class="map-caption">
+              <a href="https://www.openstreetmap.org/?mlat=44.4000&mlon=0.7000#map=15/44.4000/0.7000" target="_blank" rel="noopener">
+                Ouvrir dans OpenStreetMap
+              </a>
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== AVIS ========== -->
+  <section class="section avis section--alt">
+    <div class="container">
+      <div class="section__header">
+        <span class="section__tag">Témoignages</span>
+        <h2 class="section__title">Ce que disent nos clients</h2>
+      </div>
+      <div class="avis__stars-global">
+        <div class="stars">★★★★★</div>
+        <p>Note moyenne : <strong>5 / 5</strong></p>
+      </div>
+      <div class="avis__grid">
+        <div class="avis-card">
+          <div class="avis-card__stars">★★★★★</div>
+          <p class="avis-card__text">
+            "Un poulet rôti succulent, doré à souhait ! On revient chaque samedi
+            sans exception. Les légumes sont toujours frais et le producteur est
+            adorable. Une vraie pépite locale !"
+          </p>
+          <p class="avis-card__author">— Marie L., Villeneuve-sur-Lot</p>
+        </div>
+        <div class="avis-card">
+          <div class="avis-card__stars">★★★★★</div>
+          <p class="avis-card__text">
+            "Le meilleur poulet rôti de la région, sans hésitation. La qualité
+            est au rendez-vous, les prix sont honnêtes et on sent vraiment
+            que c'est fait avec amour. Je recommande chaudement !"
+          </p>
+          <p class="avis-card__author">— Jean-Pierre M., Agen</p>
+        </div>
+        <div class="avis-card">
+          <div class="avis-card__stars">★★★★★</div>
+          <p class="avis-card__text">
+            "Producteur local de qualité. Les pommes de terre accompagnent
+            parfaitement le poulet. On voit que les animaux sont bien élevés.
+            Un vrai plaisir de faire ses courses ici !"
+          </p>
+          <p class="avis-card__author">— Sophie B., Fumel</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== CONTACT ========== -->
+  <section class="section contact" id="contact">
+    <div class="container">
+      <div class="section__header">
+        <span class="section__tag">Nous contacter</span>
+        <h2 class="section__title">Restons en contact</h2>
+        <p class="section__intro">
+          Pour toute question, commande ou renseignement, n'hésitez pas à
+          nous appeler. Nous serons ravis de vous répondre.
+        </p>
+      </div>
+
+      <div class="contact__grid">
+        <div class="contact__card">
+          <div class="contact__card-icon">📞</div>
+          <h3>Par téléphone</h3>
+          <p>Appelez-nous directement pour toute commande ou question.</p>
+          <a href="tel:+33634965126" class="btn btn--primary">06 34 96 51 26</a>
+        </div>
+        <div class="contact__card">
+          <div class="contact__card-icon">📍</div>
+          <h3>Sur place</h3>
+          <p>Retrouvez-nous chaque samedi matin sur le parking de Téréva.</p>
+          <a href="https://www.openstreetmap.org/?mlat=44.4000&mlon=0.7000#map=15/44.4000/0.7000" target="_blank" rel="noopener" class="btn btn--outline">Voir sur la carte</a>
+        </div>
+      </div>
+
+      <div class="contact__rappel">
+        <div class="rappel-box">
+          <p>
+            <strong>Rappel :</strong> notre point de vente est ouvert uniquement le
+            <strong>samedi de 9h à 13h</strong>, sur le parking de Téréva,
+            121 route de Fumel, 47300 Villeneuve-sur-Lot.
+          </p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ========== FOOTER ========== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__grid">
+        <div class="footer__brand">
+          <p class="footer__logo">🐓 Ferme de Baratou</p>
+          <p>Production fermière locale en Lot-et-Garonne.<br>Du producteur à votre assiette.</p>
+        </div>
+        <div class="footer__links">
+          <h4>Navigation</h4>
+          <ul>
+            <li><a href="#accueil">Accueil</a></li>
+            <li><a href="#notre-ferme">Notre Ferme</a></li>
+            <li><a href="#produits">Nos Produits</a></li>
+            <li><a href="#ou-nous-trouver">Nous Trouver</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+        <div class="footer__contact">
+          <h4>Coordonnées</h4>
+          <p>📍 121 Route de Fumel<br>47300 Villeneuve-sur-Lot</p>
+          <p>📞 <a href="tel:+33634965126">06 34 96 51 26</a></p>
+          <p>🕘 Samedi 9h – 13h</p>
+        </div>
+      </div>
+      <div class="footer__bottom">
+        <p>&copy; 2024 Ferme de Baratou – Tous droits réservés.<br>
+          Vente directe de produits fermiers à Villeneuve-sur-Lot (47).</p>
+      </div>
+    </div>
+  </footer>
+
+  <a href="#top" class="back-to-top" id="backToTop" aria-label="Retour en haut">↑</a>
+
+  <script src="script.js"></script>
+</body>
+</html>
